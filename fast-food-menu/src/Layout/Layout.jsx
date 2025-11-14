@@ -1,9 +1,18 @@
+import { useState } from "react";
+import Header from "../Components/Header";
+
 const Layout = ({ children }) => {
+  const [theme, setTheme] = useState("light");
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === "light" ? "dark" : "light"));
+  };
+
   return (
-    <div className="container">
-      <header>Fast Food Menu</header>
+    <div className={`app ${theme}-theme`}>
+      <Header buttonChange={toggleTheme} />
       <menu>{children}</menu>
-      <footer>© 2025</footer>
+      <footer className="ps-4 pb-2">© 2025</footer>
     </div>
   );
 };
