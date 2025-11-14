@@ -1,24 +1,28 @@
+import BurgerImg from "../photo/burger.jpg";
+import PizzaImg from "../photo/pizza.png";
+import FriesImg from "../photo/Fries.webp";
+
 const foods = [
   {
     id: 1,
-    imagen: "/images/burger.png",
-    foodName: "Cheesburger",
+    imagen: BurgerImg,
+    foodName: "Cheeseburger",
     description: "Juicy beef burger with cheese",
     price: "SEK 5.99",
   },
   {
     id: 2,
-    imagen: "/images/pizza.png",
-    foodName: "Pepperoni pizza",
+    imagen: PizzaImg,
+    foodName: "Pepperoni Pizza",
     description: "Thin crust pizza with pepperoni",
     price: "SEK 10.99",
   },
   {
     id: 3,
-    imagen: "/images/fries.png",
-    foodName: "French Friaes",
+    imagen: FriesImg,
+    foodName: "French Fries",
     description: "Crispy golden fries",
     price: "SEK 2.99",
   },
 ];
-export default food;
+export default foods;
