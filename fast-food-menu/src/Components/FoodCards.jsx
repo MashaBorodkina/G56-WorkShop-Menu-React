@@ -7,6 +7,7 @@ const FoodCards = ({
   price,
   buttonSubmit,
   cardStyle,
+  onAddToOrder,
 }) => {
   return (
     <div className="food-card  p-5" style={cardStyle}>
@@ -14,7 +15,14 @@ const FoodCards = ({
       <h5 className="card-title pt-md-4">{foodName}</h5>
       <p className="card-description pt-md-4">{description}</p>
       <p className="card-price">{price}</p>
-      <button className="card-button mt-md-4">{buttonSubmit}</button>
+      <button
+        className="card-button mt-md-4"
+        type="button"
+        aria-label="add to order"
+        onClick={onAddToOrder}
+      >
+        {buttonSubmit}
+      </button>
     </div>
   );
 };
