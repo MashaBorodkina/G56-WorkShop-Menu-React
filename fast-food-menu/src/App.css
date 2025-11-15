@@ -8,6 +8,16 @@
   color: #222;
 }
 
+.content-block {
+  border-radius: 10px;
+  background-color: #dad5d5;
+}
+
+.order-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
 .app.light-theme {
   background-color: #ffffff;
   color: #222;
@@ -25,4 +35,65 @@
 
 .app.dark-theme .theme-toggle-btn {
   color: #fff;
+}
+
+.app.dark-theme .order-wrapper {
+  background-color: #7b7777;
+  border-color: #555;
+  color: #f5f5f5;
+}
+
+.order-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.order-row {
+  display: grid;
+  grid-template-columns: 15rem auto auto;
+  column-gap: 1rem;
+  padding: 0.75rem 0;
+  border: none;
+}
+
+.order-item-name {
+  font-size: 0.95rem;
+}
+
+.order-qty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.order-item-price {
+  justify-self: end;
+  font-size: 0.95rem;
+}
+
+.order-total {
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .order-row {
+    grid-template-columns: 1fr;
+    row-gap: 0.25rem;
+  }
+
+  .order-item-price {
+    justify-self: start;
+  }
+}
+
+.app.dark-theme .order-dark-theme {
+  background-color: #7b7777;
+  border-color: #555;
+  color: #f5f5f5;
+}
+
+.app.dark-theme .btn-outline-secondary {
+  background-color: #cac5c5;
+  color: #f5f5f5;
 }

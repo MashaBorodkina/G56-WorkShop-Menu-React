@@ -7,19 +7,17 @@ const OrderList = ({ items, onIncrease, onDecrease }) => {
     0
   );
   return (
-    <div className="container d-flex justify-content-between align-items-center">
+    <div className="container my-4 p-0">
       <h2 className="p-2 ps-4">Your Order</h2>
-      <div className="container d-flex justify-content-between align-items-center">
-        <p>Order Details</p>
-        <>
-          <ul className="list-group">
+      <div className="container content-block p-5 my-1 order-dark-theme">
+        <div className="order-inner">
+          <p className="order-subtitle mb-3 fw-semibold">Order Details</p>
+
+          <ul className="order-list">
             {items.map((item) => (
-              <li
-                key={item.id}
-                lassName="list-group-item d-flex justify-content-between align-items-center"
-              >
-                <span className="me-2">{item.foodName}</span>
-                <div className="d-flex align-items-center">
+              <li key={item.id} className="order-row">
+                <span className="order-item-name">{item.foodName}</span>
+                <div className="order-qty">
                   <button
                     type="button"
                     className="btn btn-outline-secondary"
@@ -28,7 +26,7 @@ const OrderList = ({ items, onIncrease, onDecrease }) => {
                   >
                     <BsPatchMinus size={20} />
                   </button>
-                  <span className="mx-2">{item.quantity}</span>
+                  <span className="order-qty-value mx-2">{item.quantity}</span>
                   <button
                     type="button"
                     className="btn btn-outline-secondary"
@@ -37,17 +35,17 @@ const OrderList = ({ items, onIncrease, onDecrease }) => {
                   >
                     <BsPatchPlus size={20} />
                   </button>
-                  <span className="mx-2">
-                    SEK {(item.price * item.quantity).toFixed(2)}
-                  </span>
                 </div>
+                <span className="order-item-price">
+                  SEK {(item.price * item.quantity).toFixed(2)}
+                </span>
               </li>
             ))}
           </ul>
-          <div className="mt-3 text-end fw-bold">
+          <div className="order-total mt-3 text-end fw-bold">
             Total: SEK {total.toFixed(2)}
           </div>
-        </>
+        </div>
       </div>
     </div>
   );
