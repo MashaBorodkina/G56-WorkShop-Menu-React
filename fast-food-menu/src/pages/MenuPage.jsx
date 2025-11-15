@@ -52,7 +52,7 @@ const MenuPage = () => {
 
   return (
     <>
-      <div className="container bg-light my-4 p-4">
+      <div className="container content-block my-4 p-4">
         <div className="row g-5">
           {foods.map((food) => (
             <div key={food.id} className="col-12 col-md-4 col-sm-6">
